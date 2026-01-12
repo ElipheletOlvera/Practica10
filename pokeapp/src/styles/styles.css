@@ -1,0 +1,114 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+}
+
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.app h1 {
+  color: #e3350d;
+  margin-bottom: 20px;
+}
+
+.pokemon-list {
+  display: flex;
+  gap: 20px;
+  min-height: 70vh;
+}
+
+.list {
+  width: 250px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.pokemon-item {
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  background: #f1f3f5;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: all 0.2s ease;
+}
+
+.pokemon-item:hover {
+  background: #e0e7ff;
+  transform: translateX(4px);
+}
+
+.pokemon-card {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.pokemon-card img {
+  width: 140px;
+  height: 140px;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 18px;
+  margin: 0 auto 28px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  outline: none;
+}
+
+/* Estilos para Ejercicios Extra */
+.loader {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #e3350d;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.load-more-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.fav-btn {
+  background: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
